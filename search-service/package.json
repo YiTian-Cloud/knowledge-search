@@ -1,0 +1,20 @@
+{
+  "name": "egain-search-service",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "init:qdrant": "tsx src/scripts/init_qdrant.ts",
+    "ingest": "tsx src/scripts/ingest_folder.ts",
+    "search": "tsx src/scripts/search.ts"
+  },
+  "dependencies": {
+    "@qdrant/js-client-rest": "^1.14.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3"
+  }
+}
